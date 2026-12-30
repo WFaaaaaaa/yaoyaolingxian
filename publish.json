@@ -1,0 +1,17 @@
+{
+  "plugin": "plugin",
+  "catalog": "../CPPlayer-Plugins-KMP",
+  "publisher": "wfaaaaaaa",
+  "repositoryId": "io.github.aurora-nasa-1.cp-player",
+  "repositoryName": "CPPlayer Official Plugins",
+  "releaseRepo": "WFaaaaaaa/yaoyaolingxian",
+  "tag": "v{version}",
+  "artifacts": [
+    {
+      "platform": "any",
+      "arch": "any",
+      "runtime": "js",
+      "path": "dist/huawei-music-0.1.0.zip"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "huawei-music",
+  "name": "华为音乐",
+  "version": "0.1.0",
+  "type": "js",
+  "contract": "kmp-sdk-v1",
+  "entryPoint": "index.js",
+  "capabilities": ["search", "playback", "lyricsSearch", "userPlaylists", "artistExplorer", "albumExplorer"],
+  "sdkOrigins": [
+    "https://api-drcn.music.dbankcloud.cn",
+    "https://oauth-login.platform.hicloud.com",
+    "https://oauth-login.cloud.huawei.com"
+  ],
+  "qualityOptions": [
+    { "key": "standard", "label": "标准 128k", "targetQuality": "standard" },
+    { "key": "high", "label": "HQ 320k", "targetQuality": "high" },
+    { "key": "lossless", "label": "无损 FLAC", "targetQuality": "lossless" },
+    { "key": "hi-res", "label": "超清无损 FLAC", "targetQuality": "lossless" }
+  ],
+  "settingsSchema": [
+    { "key": "token", "label": "华为音乐会话 Token（可选，登录后填）", "type": "string", "default": "" },
+    { "key": "snsUserId", "label": "华为 snsUserID（可选）", "type": "string", "default": "" }
+  ]
+}
